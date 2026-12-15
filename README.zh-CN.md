@@ -3,8 +3,7 @@
 [![张宸旭 · Chenxu Zhang — 智能体强化学习、在线策略蒸馏与 Agent harness](images/chenxu.svg)](https://tasselszcx.github.io/)
 
 <p align="center">
-  <a href="https://tasselszcx.github.io/"><img src="./images/icons/homepage.svg" width="17" height="17" align="texttop" alt="">&nbsp;<strong>学术主页</strong></a> &nbsp;·&nbsp; <a href="https://tasselszcx.github.io/">tasselszcx.github.io</a><br>
-  <a href="https://scholar.google.com/citations?user=gBtvdO8AAAAJ&amp;hl=en"><img src="./images/icons/googlescholar.svg" width="17" height="17" align="texttop" alt="">&nbsp;Google&nbsp;Scholar</a> &nbsp;&nbsp; <a href="mailto:cz3625@ic.ac.uk"><img src="./images/icons/mail.svg" width="17" height="17" align="texttop" alt="">&nbsp;邮箱</a> &nbsp;&nbsp; <a href="https://www.xiaohongshu.com/user/profile/66eaf504000000001d030537"><img src="./images/icons/rednote.svg" width="17" height="17" align="texttop" alt="">&nbsp;小红书</a>
+  <a href="https://tasselszcx.github.io/"><img src="./images/icons/homepage.svg" width="17" height="17" align="texttop" alt="">&nbsp;学术主页</a> &nbsp; <a title="Google Scholar" href="https://scholar.google.com/citations?user=gBtvdO8AAAAJ&amp;hl=en"><img src="./images/icons/googlescholar.svg" width="17" height="17" align="texttop" alt="">&nbsp;Scholar</a> &nbsp; <a href="mailto:cz3625@ic.ac.uk"><img src="./images/icons/mail.svg" width="17" height="17" align="texttop" alt="">&nbsp;邮箱</a> &nbsp; <a href="https://www.xiaohongshu.com/user/profile/66eaf504000000001d030537"><img src="./images/icons/rednote.svg" width="17" height="17" align="texttop" alt="">&nbsp;小红书</a>
 </p>
 
 你好，我是**张宸旭（Chenxu Zhang）** 👋
@@ -30,3 +29,7 @@
 我为 Datawhale 的《从零开始构建智能体》编写了[用 Dify 和 MCP 搭建个人助手的教程](https://github.com/datawhalechina/hello-agents/pull/119)，并贡献了监督微调、奖励建模和 GRPO 的训练示例。
 
 欢迎通过 [cz3625@ic.ac.uk](mailto:cz3625@ic.ac.uk) 交流研究想法或讨论合作。
+
+<p align="right">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Tasselszcx.Tasselszcx&amp;left_text=Profile%20views" height="20" alt="主页浏览次数">
+</p>
