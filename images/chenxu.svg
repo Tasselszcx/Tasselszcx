@@ -1,20 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 166" width="940" height="166" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 176" width="940" height="176" role="img" aria-labelledby="title">
 <title id="title">Chenxu Zhang · 张宸旭</title>
-<defs>
-  <linearGradient id="paper" x2="0%" y2="100%">
-    <stop stop-color="#ffffff"/><stop offset="1" stop-color="#f8faff"/>
-  </linearGradient>
-</defs>
-<rect width="940" height="166" rx="10" fill="url(#paper)"/>
-<text x="30" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="bold" fill="#182c47" letter-spacing="-1.6">Chenxu Zhang<tspan dx="21" font-size="32" letter-spacing="4" fill="#405e83" font-family="Songti SC, STSong, SimSun, serif" font-weight="normal">张宸旭</tspan></text>
-<g font-family="Georgia, 'Times New Roman', serif" fill="#244f8d" font-size="23">
-  <text x="32" y="121">Agentic RL<tspan fill="#cf7737" dx="12">·</tspan><tspan dx="12">On-policy distillation</tspan><tspan fill="#cf7737" dx="12">·</tspan><tspan dx="12">Agent harness</tspan></text>
+<style>
+  @media (prefers-color-scheme:dark) {
+    [fill="#ffffff"] { fill: #0d1117; }
+    [fill="#172f50"] { fill: #e8eef6; }
+    #haze [stop-color="#ffffff"] { stop-color: #0d1117; }
+    [fill="#4d6380"] { fill: #b0c3db; }
+    [fill="#c66b32"] { fill: #eaa36d; }
+    [fill="#345a89"] { fill: #a7c6f3; }
+    [stop-color="#dfecff"] { stop-color: #17273e; }
+    [stroke="#2456ac"] { stroke: #84b6fa; }
+    [stroke="#477bc0"] { stroke: #659ae1; }
+    [stroke="#244f95"] { stroke: #99bfea; }
+    [fill="#ffac6d"] { fill: #f5ac71; }
+  }
+</style>
+<rect width="940" height="176" rx="9" fill="#ffffff"/>
+<g font-family="Georgia, 'Times New Roman', serif">
+  <text x="24" y="83" font-size="50" font-weight="bold" fill="#172f50" letter-spacing="-1.4">Chenxu Zhang<tspan dx="21" dy="-3" font-size="30" letter-spacing="3" fill="#4d6380" font-family="Songti SC, STSong, SimSun, serif" font-weight="normal">张宸旭</tspan></text>
+  <text x="26" y="125" font-size="22" fill="#345a89">Agentic RL<tspan dx="12" fill="#c66b32">·</tspan><tspan dx="12">On-policy distillation</tspan><tspan dx="12" fill="#c66b32">·</tspan><tspan dx="12">Agent harness</tspan></text>
 </g>
-<svg x="576" y="0" width="356" height="166" viewBox="0 0 470 224" fill="none" aria-hidden="true">
+<svg x="575" y="6" width="355" height="164" viewBox="0 0 470 224" fill="none" aria-hidden="true">
 <defs>
  <linearGradient id="edges"><stop stop-color="white" stop-opacity="0"/><stop offset=".165" stop-color="white"/><stop offset=".86" stop-color="white"/><stop offset=".995" stop-color="white" stop-opacity="0"/></linearGradient>
  <mask id="soft"><rect width="470" height="224" fill="url(#edges)"/></mask>
- <linearGradient id="haze" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#dfecff"/><stop offset="1" stop-color="#f8faff"/></linearGradient>
+ <linearGradient id="haze" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#dfecff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
 </defs>
 <circle cx="338" cy="57" r="33" fill="#ffac6d"/>
 <path d="M321 14v-6m54 38 6-2m-21-18 4-6" stroke="#ffae72" stroke-linecap="round" stroke-width="1.4"/>
