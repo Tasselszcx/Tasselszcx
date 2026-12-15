@@ -26,7 +26,7 @@ I also work on [HEART-Bench](https://arxiv.org/abs/2605.30058), which tests whet
 
 <a href="https://github.com/datawhalechina/hello-agents"><img src="./images/icons/datawhale.png" width="22" height="22" align="absmiddle" alt="">&nbsp;<strong>Hello-Agents</strong></a> &nbsp; <a href="https://github.com/datawhalechina/hello-agents/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdatawhalechina%2Fhello-agents&amp;query=%24.stargazers_count&amp;logo=github&amp;label=Stars&amp;style=social" height="20" align="absmiddle" alt="Hello-Agents stars"></a>
 
-For Datawhale’s open-source course **《从零开始构建智能体》**, I wrote the [Dify and MCP tutorial](https://github.com/datawhalechina/hello-agents/pull/119) and contributed training examples for supervised fine-tuning, reward modeling and GRPO.
+I co-led the design of the [**GRPO training module**](https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter11/%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0%20Agentic-RL.md#114-grpo-%E8%AE%AD%E7%BB%83) in the Agentic RL chapter of Datawhale’s **《从零开始构建智能体》**. In our example, the model generates four answers to each math problem and updates its policy based on their relative rewards. I also wrote the [Dify and MCP tutorial](https://github.com/datawhalechina/hello-agents/pull/119) and contributed training examples for supervised fine-tuning and reward modeling.
 
 Feel free to reach out at [cz3625@ic.ac.uk](mailto:cz3625@ic.ac.uk) to discuss research or collaborations.
 

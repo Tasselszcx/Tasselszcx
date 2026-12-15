@@ -26,7 +26,7 @@
 
 <a href="https://github.com/datawhalechina/hello-agents"><img src="./images/icons/datawhale.png" width="22" height="22" align="absmiddle" alt="">&nbsp;<strong>Hello-Agents</strong></a> &nbsp; <a href="https://github.com/datawhalechina/hello-agents/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdatawhalechina%2Fhello-agents&amp;query=%24.stargazers_count&amp;logo=github&amp;label=Stars&amp;style=social" height="20" align="absmiddle" alt="Hello-Agents stars"></a>
 
-我为 Datawhale 的《从零开始构建智能体》编写了[用 Dify 和 MCP 搭建个人助手的教程](https://github.com/datawhalechina/hello-agents/pull/119)，并贡献了监督微调、奖励建模和 GRPO 的训练示例。
+在 Datawhale《从零开始构建智能体》第十一章（Agentic RL）中，我和其他作者共同牵头设计了 [**GRPO 训练模块**](https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter11/%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0%20Agentic-RL.md#114-grpo-%E8%AE%AD%E7%BB%83)。在实战示例中，模型为同一道数学题生成 4 个答案，再根据组内相对奖励更新策略。我还贡献了监督微调和奖励建模的训练示例，并编写了[用 Dify 和 MCP 搭建个人助手的教程](https://github.com/datawhalechina/hello-agents/pull/119)。
 
 欢迎通过 [cz3625@ic.ac.uk](mailto:cz3625@ic.ac.uk) 交流研究想法或讨论合作。
 
