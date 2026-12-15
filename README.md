@@ -1,17 +1,20 @@
 [![Chenxu Zhang · 张宸旭 — Agentic RL, On-policy distillation, Agent harness](images/chenxu.svg)](https://tasselszcx.github.io/)
 
 <p align="center">
-  <a href="https://tasselszcx.github.io/"><img src="images/icons/homepage.svg" width="20" height="20" align="middle" alt="">&nbsp;<strong>Homepage</strong></a>&nbsp;&nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=gBtvdO8AAAAJ&amp;hl=en"><img src="images/icons/googlescholar.svg" width="19" height="19" align="middle" alt="">&nbsp;Google&nbsp;Scholar</a>&nbsp;&nbsp;·&nbsp;
-  <a href="mailto:cz3625@ic.ac.uk"><img src="images/icons/mail.svg" width="19" height="19" align="middle" alt="">&nbsp;Email</a>&nbsp;&nbsp;·&nbsp;
-  <a href="https://www.xiaohongshu.com/user/profile/66eaf504000000001d030537"><img src="images/icons/xiaohongshu-app.png" width="20" height="20" align="middle" alt="">&nbsp;小红书</a>
+  <a href="https://tasselszcx.github.io/"><img src="images/icons/homepage.svg" width="20" height="20" align="middle" alt="">&nbsp;<strong>Homepage</strong></a> &nbsp;·&nbsp; <a href="https://tasselszcx.github.io/">tasselszcx.github.io</a>
 </p>
 
-Hi, I’m **Chenxu Zhang (张宸旭)** 👋 I’m an **Agentic RL intern at [Meituan LongCat](https://longcat.ai/)**. I study how agents learn from experience, especially when feedback comes many steps after a mistake.
+<p align="center">
+  <a href="https://scholar.google.com/citations?user=gBtvdO8AAAAJ&amp;hl=en"><img src="images/icons/googlescholar.svg" width="18" height="18" align="middle" alt="">&nbsp;Google&nbsp;Scholar</a> &nbsp;·&nbsp;
+  <a href="mailto:cz3625@ic.ac.uk"><img src="images/icons/mail.svg" width="18" height="18" align="middle" alt="">&nbsp;Email</a> &nbsp;·&nbsp;
+  <a href="https://www.xiaohongshu.com/user/profile/66eaf504000000001d030537"><img src="images/icons/xiaohongshu-app.png" width="18" height="18" align="middle" alt="">&nbsp;小红书</a>
+</p>
+
+Hi, I’m **Chenxu Zhang (张宸旭)** 👋
+
+I’m an **Agentic RL intern at [Meituan LongCat](https://longcat.ai/)**. I study how agents learn from experience, especially when feedback comes many steps after a mistake.
 
 I studied Applied Machine Learning at **Imperial College London** and earned my BEng in Intelligent Manufacturing Engineering at **Tongji University**. At [PKU OpenDCAI](https://github.com/OpenDCAI), I worked on agent workflows and visual skills with collaborators at ByteDance. I also interned at Momenta and Siemens.
-
-You can find my papers, research experience and latest updates at **[tasselszcx.github.io](https://tasselszcx.github.io/)**.
 
 ## Research
 
@@ -25,8 +28,8 @@ I also work on [HEART-Bench](https://arxiv.org/abs/2605.30058), which tests whet
 
 ## Open source
 
-<a href="https://github.com/datawhalechina/hello-agents"><img src="images/icons/datawhale.png" width="25" height="25" align="middle" alt="">&nbsp;<strong>Hello-Agents · 从零开始构建智能体</strong></a> &nbsp; <a href="https://github.com/datawhalechina/hello-agents/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdatawhalechina%2Fhello-agents&amp;query=%24.stargazers_count&amp;logo=github&amp;label=Stars&amp;style=social" height="20" align="middle" alt="Hello-Agents stars"></a>
+<a href="https://github.com/datawhalechina/hello-agents"><img src="images/icons/datawhale.png" width="25" height="25" align="middle" alt="">&nbsp;<strong>Hello-Agents</strong></a> &nbsp; <a href="https://github.com/datawhalechina/hello-agents/stargazers"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdatawhalechina%2Fhello-agents&amp;query=%24.stargazers_count&amp;logo=github&amp;label=Stars&amp;style=social" height="20" align="middle" alt="Hello-Agents stars"></a>
 
-For Datawhale’s open-source course, I wrote the [Dify and MCP tutorial](https://github.com/datawhalechina/hello-agents/pull/119) and contributed training examples for supervised fine-tuning, reward modeling and GRPO.
+For Datawhale’s open-source course **《从零开始构建智能体》**, I wrote the [Dify and MCP tutorial](https://github.com/datawhalechina/hello-agents/pull/119) and contributed training examples for supervised fine-tuning, reward modeling and GRPO.
 
 Feel free to reach out at [cz3625@ic.ac.uk](mailto:cz3625@ic.ac.uk) to discuss research or collaborations.
