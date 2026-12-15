@@ -3,7 +3,7 @@
 [![Chenxu Zhang · 张宸旭 — Agentic RL, On-policy distillation, Agent harness](images/chenxu.svg)](https://tasselszcx.github.io/)
 
 <p align="center">
-  <a href="https://tasselszcx.github.io/"><img src="./images/icons/homepage.svg" width="17" height="17" align="texttop" alt="">&nbsp;Homepage</a> &nbsp; <a title="Google Scholar" href="https://scholar.google.com/citations?user=gBtvdO8AAAAJ&amp;hl=en"><img src="./images/icons/googlescholar.svg" width="17" height="17" align="texttop" alt="">&nbsp;Scholar</a> &nbsp; <a href="mailto:cz3625@ic.ac.uk"><img src="./images/icons/mail.svg" width="17" height="17" align="texttop" alt="">&nbsp;Email</a> &nbsp; <a href="https://www.xiaohongshu.com/user/profile/66eaf504000000001d030537"><img src="./images/icons/rednote.svg" width="17" height="17" align="texttop" alt="">&nbsp;小红书</a>
+  <a href="https://tasselszcx.github.io/" title="Academic homepage"><img src="./images/icons/homepage.svg" width="17" height="17" align="texttop" alt="">&nbsp;Home</a>&nbsp; <a title="Google Scholar" href="https://scholar.google.com/citations?user=gBtvdO8AAAAJ&amp;hl=en"><img src="./images/icons/googlescholar.svg" width="17" height="17" align="texttop" alt="">&nbsp;Scholar</a>&nbsp; <a href="mailto:cz3625@ic.ac.uk"><img src="./images/icons/mail.svg" width="17" height="17" align="texttop" alt="">&nbsp;Email</a>&nbsp; <a href="https://www.xiaohongshu.com/user/profile/66eaf504000000001d030537"><img src="./images/icons/rednote.svg" width="17" height="17" align="texttop" alt="">&nbsp;小红书</a>
 </p>
 
 Hi, I’m **Chenxu Zhang (张宸旭)** 👋
