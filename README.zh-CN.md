@@ -12,6 +12,8 @@
 
 我本科就读于**同济大学**智能制造工程专业，随后在**帝国理工学院**攻读应用机器学习硕士学位。在[北京大学 OpenDCAI](https://github.com/OpenDCAI) 实习期间，我与字节跳动团队合作研究智能体工作流和视觉技能。我也曾在 Momenta 和西门子实习。
 
+**ICLR 2027** · [MCGPO](https://tasselszcx.github.io/?lang=zh#zhang2026mcgpo)、[CreativeBench2.0](https://tasselszcx.github.io/?lang=zh#wang2027creativebench) 和 [EGAS](https://tasselszcx.github.io/?lang=zh#guo2027egas) 三篇论文获录用。
+
 ## 研究方向
 
 - **Agentic RL** · 在 [MCGPO](https://arxiv.org/abs/2610.13755) 中，我们比较智能体在相似状态、相近任务进度下做出的不同选择，研究哪些动作更有助于完成任务。

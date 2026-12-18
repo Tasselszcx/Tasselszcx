@@ -12,6 +12,8 @@ I’m an **Agentic RL intern at [Meituan LongCat](https://longcat.ai/)**. I stud
 
 I studied Applied Machine Learning at **Imperial College London** and earned my BEng in Intelligent Manufacturing Engineering at **Tongji University**. At [PKU OpenDCAI](https://github.com/OpenDCAI), I worked on agent workflows and visual skills with collaborators at ByteDance. I also interned at Momenta and Siemens.
 
+**ICLR 2027** · Three of our papers were accepted — [MCGPO](https://tasselszcx.github.io/?lang=en#zhang2026mcgpo), [CreativeBench2.0](https://tasselszcx.github.io/?lang=en#wang2027creativebench) and [EGAS](https://tasselszcx.github.io/?lang=en#guo2027egas).
+
 ## Research
 
 - **Agentic RL** · [MCGPO](https://arxiv.org/abs/2610.13755) compares actions at similar stages of a task to identify which decisions helped an agent succeed.
