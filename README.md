@@ -14,6 +14,8 @@ I studied Applied Machine Learning at **Imperial College London** and earned my 
 
 **ICLR 2027** · Three of our papers were accepted — [MCGPO](https://tasselszcx.github.io/?lang=en#zhang2026mcgpo), [CreativeBench2.0](https://tasselszcx.github.io/?lang=en#wang2027creativebench) and [EGAS](https://tasselszcx.github.io/?lang=en#guo2027egas).
 
+**ISSTA 2026** · In [CodeOCR](https://tasselszcx.github.io/?lang=en#shi2026codeocr), we studied how well vision-language models understand code from compressed images.
+
 ## Research
 
 - **Agentic RL** · [MCGPO](https://arxiv.org/abs/2610.13755) compares actions at similar stages of a task to identify which decisions helped an agent succeed.

@@ -14,6 +14,8 @@
 
 **ICLR 2027** · [MCGPO](https://tasselszcx.github.io/?lang=zh#zhang2026mcgpo)、[CreativeBench2.0](https://tasselszcx.github.io/?lang=zh#wang2027creativebench) 和 [EGAS](https://tasselszcx.github.io/?lang=zh#guo2027egas) 三篇论文获录用。
 
+**ISSTA 2026** · 在 [CodeOCR](https://tasselszcx.github.io/?lang=zh#shi2026codeocr) 中，我们研究视觉语言模型能否通过压缩后的代码图像，用更少的词元读懂代码。
+
 ## 研究方向
 
 - **Agentic RL** · 在 [MCGPO](https://arxiv.org/abs/2610.13755) 中，我们比较智能体在相似状态、相近任务进度下做出的不同选择，研究哪些动作更有助于完成任务。
